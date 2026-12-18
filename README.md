@@ -2,12 +2,14 @@
 
 # Hi, I'm Ibrahim Muhammed Elsamahy 👋
 
-### Entry-Level Network Engineer · CCNA Trainee at NTI · Data Science Student
+### Cybersecurity Track · CCNA Trainee at NTI
 
 📍 Tanta, Egypt
 
-I build practical projects across **computer vision**, **deep learning**,
-**embedded systems**, and **mobile apps** — and I care about turning
+My main track is **cybersecurity**, built on a networking foundation.
+I practice hands-on labs in **penetration testing** and **network security**,
+and I also build practical projects across **computer vision**,
+**deep learning**, **embedded systems**, and **mobile apps** — turning
 coursework into things that actually work end to end.
 
 </div>
@@ -67,15 +69,20 @@ A Wi-Fi controlled car with two ways to drive it and a scanning radar.
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Cisco](https://img.shields.io/badge/CCNA-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
 
-**Areas:** Computer Vision · Deep Learning · Embedded Systems ·
-Computer Networks · Data Science
+**Areas:** Cybersecurity · Penetration Testing · Computer Networks ·
+Computer Vision · Deep Learning · Embedded Systems
+
+**Security lab tools:** Nmap · Metasploit · Hydra · John the Ripper ·
+Hping · OpenSSL · Kali Linux
 
 ---
 
 ## 🌱 Currently
 
-- Training for **CCNA** at NTI
-- Studying **data science**, computer vision, and deep learning
+- On the **cybersecurity track**, training for **CCNA** at NTI
+- Practicing penetration-testing labs: reconnaissance, exploitation,
+  password attacks, hashing, and encryption
+- Studying computer vision and deep learning
 - Building and refining the projects above, one working version at a time
 
 ---
